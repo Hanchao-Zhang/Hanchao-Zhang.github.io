@@ -1,4 +1,4 @@
-url: "hanchaozhang.xyz "
+url: "https://hanchaozhang.xyz"
 # baseurl: Hanchao-Zhang.github.io
 # Basic Information
 title: Hanchao Zhang
@@ -16,9 +16,8 @@ address_link: https://www.google.com/maps/search/?api=1&query=116+New+Montgomery
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant jekyll theme for academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Hanchao Zhang, data science, statistics, machine learning, causal inference, clustering
+description: "Hanchao Zhang, Founding Data Scientist at Unity. Statistics, machine learning, causal inference and clustering of complex data."
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
@@ -41,7 +40,7 @@ enable_footnote: false
 
 # Google Analytics ID
 # Please remove this if you don't use Google Analytics
-google_analytics: UA-111540567-4
+# google_analytics: UA-111540567-4  # off: Universal Analytics stopped collecting in July 2024; tracking again needs a GA4 G- id and a gtag snippet
 
 # Use this project as a remote theme for GitHub Pages
 # See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll

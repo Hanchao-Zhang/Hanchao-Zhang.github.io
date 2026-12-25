@@ -11,9 +11,7 @@
   {% if site.keywords %}  
   <meta name="keywords" content="{{ site.keywords }}">
   {% endif %}
-  {% if site.canonical %}
-  <link rel="canonical" href="{{ site.canonical }}" />
-  {% endif %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}" />
 
   <link rel="icon" media="(prefers-color-scheme:dark)" href="{{ site.favicon_dark }}" type="image/png" />
   <link rel="icon" media="(prefers-color-scheme:light)" href="{{ site.favicon }}" type="image/png" />
@@ -30,14 +28,7 @@
 
 </head>
 
-<!--  -->
-<!-- Vanta.js and Three.js -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.birds.min.js"></script>
-<!--  -->
 <body>
-  <!-- 🌌 Vanta background lives behind everything -->
-  <div id="vanta-bg" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;"></div>
 
   <!-- 💻 Your content is wrapped here -->
   <div class="wrapper" style="position: relative; z-index: 1;">
@@ -202,42 +193,6 @@
     ga('send', 'pageview');
   </script>
   {% endif %}
-  <!-- Vanta + Three.js -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
-<script>
-  var vantaEffect = null;
-  var darkMQ = window.matchMedia("(prefers-color-scheme: dark)");
-
-  function initVanta() {
-    if (vantaEffect) { vantaEffect.destroy(); }
-    var dark = darkMQ.matches;
-    vantaEffect = VANTA.BIRDS({
-      el: "#vanta-bg",
-      mouseControls: true,
-      touchControls: true,
-      gyroControls: true,
-      minHeight: 200.00,
-      minWidth: 200.00,
-      scale: 1.00,
-      scaleMobile: 1.00,
-      backgroundColor: dark ? 0x16161a : 0xffffff,  // match page bg per scheme
-      color1: dark ? 0xab82c5 : 0x57068C,           // birds: lighter orchid in dark
-      color2: dark ? 0x5a5a66 : 0x999999,           // accent birds
-      birdSize: 1.5,
-      wingSpan: 20,
-      speedLimit: 3.00,
-      separation: 50.00,
-      alignment: 50.00,
-      cohesion: 50.00,
-      quantity: 2
-    });
-  }
-
-  initVanta();
-  // Re-init when the OS / DevTools color scheme changes
-  darkMQ.addEventListener("change", initVanta);
-  </script>
 
 
 </body>

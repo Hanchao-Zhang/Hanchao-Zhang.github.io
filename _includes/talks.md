@@ -14,7 +14,7 @@
   </div>
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-    <div class="title"><a href="assets/files/cpc2/presentation.html" target="_blank">Common Principal Components Subspace for Positive Semi-Definie Matrices</a></div>
+    <div class="title"><a href="assets/files/cpc2/presentation.html" target="_blank">Common Principal Components Subspace for Positive Semi-Definite Matrices</a></div>
     <div class="author"><strong>Hanchao Zhang</strong>, Thaddeus Tarpey</div>
     <div class="periodical"><em>the Joint Statistical Meeting <strong>(JSM)</strong>, 2024, Portland, OR.</em></div>
     <div class="links">
@@ -39,7 +39,7 @@
   </div>
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-    <div class="title"><a href="assets/files/TenHave2023.pdf" target="_blank">K-Tensors: Clustering Postive Semi-Definite Matrices</a></div>
+    <div class="title"><a href="assets/files/TenHave2023.pdf" target="_blank">K-Tensors: Clustering Positive Semi-Definite Matrices</a></div>
     <div class="author"><strong>Hanchao Zhang</strong>, Thaddeus Tarpey</div>
     <div class="periodical"><em>Thomas R. Ten Have Symposium <strong>(TTHS)</strong>, Harvard University, 2023, Cambridge, MA.</em></div>
     <div class="links">

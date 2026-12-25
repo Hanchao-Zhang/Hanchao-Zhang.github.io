@@ -38,7 +38,7 @@
   </div>
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-    <div class="title"><a href="">On the Inference of Confounders for Mediation Analysis</a></div>
+    <div class="title"><a>On the Inference of Confounders for Mediation Analysis</a></div>
     <div class="author"><strong>Hanchao Zhang, Thaddeus Tarpey</strong></div>
     <div class="periodical"><em>arXiv <strong>(arXiv)</strong>, Jun. 2024.</em></div>
     <div class="links">
@@ -88,7 +88,7 @@
   </div>
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-    <div class="title"><a href="">Bregman Clustering with Independent Component Analysis-informed Posterior Geometry</a></div>
+    <div class="title"><a>Bregman Clustering with Independent Component Analysis-informed Posterior Geometry</a></div>
     <div class="author"><strong>Hanchao Zhang, Thaddeus Tarpey</strong></div>
     <div class="periodical"><em>arXiv <strong>(arXiv)</strong>, Jun. 2023.</em></div>
     <div class="links">
@@ -113,7 +113,7 @@
   </div>
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
-    <div class="title"><a href="">COLT: Clustering via Optimal Linear Transformation</a></div>
+    <div class="title"><a>COLT: Clustering via Optimal Linear Transformation</a></div>
     <div class="author"><strong>Hanchao Zhang, Thaddeus Tarpey</strong></div>
     <div class="periodical"><em>arXiv <strong>(arXiv)</strong>, Jun. 2022.</em></div>
     <div class="links">
@@ -140,7 +140,7 @@
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="https://americanhealth.jhu.edu/open-case-studies" target="_blank">Open Case Studies</a></div>
-    <div class="author">Stephanie Hicks, Leah Jager, Margaret Taub, Carrie Wright, John Muschelli, Lyla Atta, Michael Breshock, Qier Meng, Alexandra Stephens, <strong>Hanchao Zhang</strong>, and etc. </div>
+    <div class="author">Stephanie Hicks, Leah Jager, Margaret Taub, Carrie Wright, John Muschelli, Lyla Atta, Michael Breshock, Qier Meng, Alexandra Stephens, <strong>Hanchao Zhang</strong>, et al. </div>
     <div class="periodical"><em>the Johns Hopkins University, and Bloomberg American Health Initiative.</em></div>
     <div class="links">
       <a href="https://americanhealth.jhu.edu/open-case-studies" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Website</a>

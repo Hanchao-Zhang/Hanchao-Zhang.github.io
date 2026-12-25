@@ -73,7 +73,7 @@
       </li>
       <li class="l3">
         <span class="school"><a href="https://www.jhu.edu/" target="_blank" rel="noopener">Johns Hopkins University</a></span>
-        <div class="deg">M.S. in Applied Mathematics and Statistics · <span class="yr">2020</span></div>
+        <div class="deg">Visiting Student, Applied Mathematics and Statistics · <span class="yr">2020</span></div>
       </li>
       <li class="l4">
         <span class="school"><a href="https://www.cornell.edu/" target="_blank" rel="noopener">Cornell University</a></span>

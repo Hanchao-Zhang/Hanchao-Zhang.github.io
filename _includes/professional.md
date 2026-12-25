@@ -22,8 +22,8 @@
     <div class="entry-content">
       <h3><i class="fas fa-briefcase"></i> Research Data Scientist, Google</h3>
       <ul>
-        <li>Apply statistical methods to analyze complex strategic questions</li>
-        <li>Optimize decision-making processes across company initiatives</li>
+        <li>Applied statistical methods to analyze complex strategic questions</li>
+        <li>Optimized decision-making processes across company initiatives</li>
       </ul>
     </div>
   </div>
